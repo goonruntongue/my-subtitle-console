@@ -1,0 +1,29 @@
+{
+  "name": "my-subtitle-console",
+  "version": "0.1.0",
+  "private": true,
+  "description": "字幕編集コンソール",
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "jp.flashmelody.subtitleconsole",
+    "productName": "MY SUBTITLE CONSOLE",
+    "files": [
+      "app/**/*",
+      "desktop/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "assets/app.ico"
+    },
+    "compression": "normal"
+  }
+}

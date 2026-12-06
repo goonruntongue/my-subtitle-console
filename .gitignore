@@ -1,0 +1,5 @@
+node_modules/
+dist/
+neo-original.html
+*.log
+仕様メモ.md
